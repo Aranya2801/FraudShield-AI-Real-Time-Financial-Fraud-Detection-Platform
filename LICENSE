@@ -1,0 +1,50 @@
+MIT License
+
+Copyright (c) 2024 FraudShield AI Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Why MIT License?
+
+The MIT License was selected for FraudShield AI for the following reasons:
+
+1. MAXIMUM ADOPTION: Financial institutions, fintech startups, and researchers
+   can freely adopt and deploy the platform without legal friction. This
+   accelerates real-world fraud prevention impact.
+
+2. COMMERCIAL USE PERMITTED: Banks and payment processors can integrate
+   FraudShield AI into commercial products, enabling enterprise adoption
+   without licensing costs or compliance concerns.
+
+3. RESEARCH FRIENDLY: Academic researchers can freely use, modify, and extend
+   the codebase for fraud detection research, including publishing papers that
+   build on this work.
+
+4. COMMUNITY CONTRIBUTIONS: The permissive license encourages contributions
+   from the global security and ML community, improving detection capabilities
+   for everyone.
+
+5. INDUSTRY STANDARD: MIT is the most recognized open-source license in the
+   fintech and AI space, reducing legal review burden for enterprise adopters.
+
+The authors believe that better fraud detection technology, freely available
+to all institutions, creates a safer financial ecosystem for everyone — which
+aligns with the core mission of this project.
